@@ -1,3 +1,6 @@
+
+![](https://github.com/LeoYiChen/i4ai-WCCI2020-CISM/blob/master/header.jpg)
+
 ### IEEE WCCI2020 Special Session on Computational Intelligence and Smart Manufacturing (CISM)
 
 https://wcci2020.org/cross-disciplinary-applications-sessions/ 
